@@ -1,6 +1,6 @@
 # D197 Version Control
 
-
+Git version 2.50.1 (Apple Git-155)
 
 ## Getting started
 
