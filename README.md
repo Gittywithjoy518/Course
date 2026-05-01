@@ -1,6 +1,11 @@
 # D197 Version Control
 
+<<<<<<< HEAD
 Git version 2.50.1 (Apple Git-155)
+=======
+Lee WGU Student ID: 011777110
+
+>>>>>>> Test
 
 ## Getting started
 
