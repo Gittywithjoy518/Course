@@ -1,0 +1,15 @@
+For the merge conflict: The README.md was changed in two different places;
+One at the HEAD of the Working branch and one at the detached head on the Test branch.
+I accepted the most recent change from the Test branch
+to overwrite the change on the Working branch and merged the change
+
+For changes in C1, I did the following:
+Example1.html - The title is in bold and there is an unordered list present for what Odyssesus
+would like to return to
+
+Example2.html - Ive posed a question on whether a child knows the Muffin Man
+and generated a table taht describes the baked goods he sells
+
+Example3.html - I've added a an underlined title as well as a section that lists examples
+of the three distinct writing systems used in Japan. I've also used a header to for "Writing Systems"
+which is under the title of "Learning Japanese."
